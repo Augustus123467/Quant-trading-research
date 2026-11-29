@@ -1,6 +1,6 @@
 # Quantitative Trading Research
 
-A research and development project focused on quantitative finance, algorithmic trading, statistical analysis, and risk management.
+Research and development on a group of projects focus around quantative finance strategies.
 
 ## Objectives
 
@@ -25,10 +25,9 @@ Quant-trading-research/
 ├── data/
 ├── notebooks/
 ├── src/
-│   ├── backtesting/
-│   ├── strategies/
-│   ├── risk/
-│   └── analysis/
+│   ├── monte-carlo/
+|       ├── monte-carlo-v1/
+|       ├── monte-carlo-v2/
 ├── tests/
 ├── results/
 ├── docs/

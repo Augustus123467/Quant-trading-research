@@ -1,6 +1,6 @@
 # Quantitative Trading Research
 
-Research and development on a group of projects focus around quantative finance strategies.
+Research and development on a group of projects focused on quantitative finance strategies.
 
 ## Objectives
 
